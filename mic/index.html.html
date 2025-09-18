@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Akindele Michael — Google Ads & Meta Ads Specialist</title>
+  <meta name="description" content="Certified Google Ads & Meta Ads specialist helping brands grow with paid ads, SEO, and WordPress development. Book a free consultation." />
+  <meta property="og:title" content="Akindele Michael — Google Ads & Meta Ads Specialist" />
+  <meta property="og:description" content="Certified Google Ads & Meta Ads specialist helping brands grow with paid ads, SEO, and WordPress development." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <style>
+    /* ========== DESIGN TOKENS ========== */
+    :root{
+      --bg: #0b1220;
+      --card:#0e172a;
+      --muted:#94a3b8;
+      --text:#e2e8f0;
+      --brand:#0ea5e9;      /* sky-500 */
+      --accent:#22c55e;     /* green-500 */
+      --warn:#f59e0b;       /* amber-500 */
+      --danger:#ef4444;     /* red-500 */
+      --radius:20px;
+      --shadow: 0 10px 30px rgba(2, 8, 23, 0.4);
+      --glass: rgba(255,255,255,0.06);
+      --grid-gap: 22px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";}
+
+    .firstpage{
+      display: flex;
+      flex-direction: row;
+    }
+
+    body{
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(14,165,233,0.15), transparent 60%),
+        radial-gradient(900px 500px at 90% 10%, rgba(34,197,94,0.12), transparent 55%),
+        linear-gradient(180deg, #0b1220 0%, #0b1220 100%);
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1200px;margin:0 auto;padding:24px}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:5px 20px;border-radius:1px;
+      background: linear-gradient(135deg, var(--brand), #38bdf8);
+      color:white;font-weight:700;border:0;cursor:pointer;
+      box-shadow: var(--shadow); transition:.2s transform ease, .2s filter ease;
+      text-decoration:none;
+    }
+    .btn:hover{transform:translateY(-2px); filter:brightness(1.05)}
+    .btn-outline{
+      background:transparent; border:2px solid var(--brand); color:var(--text); font-size: 12px;
+    }
+    .btn-light{background:white;color:#0b1220}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:9px;background:blue;color:white;border:1px solid rgba(255,255,255,.08); font-size: 13
+      px;}
+
+
+    /* Hamburger hidden on desktop */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: var(--card);
+  padding: 16px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.mobile-menu a {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.nav-links a:hover{
+  color: #0ea5e9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  .mobile-menu.show {
+    display: flex;
+  }
+}
+
+
+
+
+
+
+
+    header.nav{
+      position:sticky;top:0;z-index:40;
+      backdrop-filter:saturate(180%) blur(10px);
+      background:linear-gradient(180deg, rgba(2,6,23,.75), rgba(2,6,23,.55));
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .nav-inner{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;max-width:1200px;margin:0 auto}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.3px}
+    .nav-links a{opacity:.85;margin:0 10px}
+    .theme-toggle{border:0;background:transparent;color:var(--text);cursor:pointer;font-weight:700}
+    /* Hero */
+    .hero{display:grid;
+      grid-template-columns: 1fr;
+      gap:var(--grid-gap);
+      align-items:center;
+      padding:56px 0
+    }
+    .experience{
+      width: 100%;
+    }
+    .experience h2{
+      position: relative;
+    }
+    .experience h2::after, .underscore h3::after{
+      content: "";
+      background-color: rgb(0, 183, 255);
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 100%;
+      height: 1px;
+    }
+    .worktogether{
+      padding: 0px 50px;
+    }
+    .underscore h3{
+      position: relative;
+    }
+    .whatsappup{
+      margin-top: 8px;
+    }
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .hero .left{padding:36px}
+    h1{font-size:44px;line-height:1.05;margin:0 0 14px}
+    .sub{color:var(--muted);font-size:18px;margin-bottom:22px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+    .kpi{padding:16px;border-radius:16px;background:rgba(255,255,255,.03);border:1px dashed rgba(255,255,255,.08);text-align:center}
+    .kpi .num{font-size:28px;font-weight:900}
+    .hero .right{padding:0;position:relative;min-height:420px;overflow:hidden}
+    .orb{
+      position:absolute;inset:0;border-radius:var(--radius);background:
+        radial-gradient(1000px 600px at 60% 20%, rgba(14,165,233,0.35), transparent 50%),
+        radial-gradient(800px 400px at 30% 80%, rgba(34,197,94,0.3), transparent 40%),
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      overflow:hidden;
+    }
+    .orb svg{position:absolute;inset:0;width:100%;height:100%;opacity:.35;mix-blend-mode:screen}
+    .orb img{
+        width: 100%;
+    }
+    /* Sections */
+    section{padding:56px 0}
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .section-title h2{margin:0;font-size:28px}
+    .grid{display:grid;gap:var(--grid-gap)}
+    .grid-3{grid-template-columns:repeat(3, 1fr)}
+    .grid-2{grid-template-columns:repeat(2, 1fr)}
+    .service{padding:22px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);position:relative;overflow:hidden}
+    .service h3{margin:0 0 10px}
+    .service .tag{position:absolute;top:12px;right:12px;font-size:12px;padding:6px 10px;border-radius:999px;background:#052638;color:#a5e8ff;border:1px solid rgba(14,165,233,.35)}
+    .skills{display:grid;gap:14px;margin-top:12px}
+    .skill{display:grid;grid-template-columns:100px 1fr;gap:10px;align-items:center}
+    .bar{height:10px;border-radius:999px;background:#0b192b;position:relative;overflow:hidden}
+    .bar > i{position:absolute;inset:0;width:0;height:100%;background:linear-gradient(90deg, var(--brand), #38bdf8)}
+    .case{padding:22px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--grid-gap)}
+    .stat{padding:18px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);text-align:center}
+    .stat .big{font-size:30px;font-weight:900}
+    .card-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .faq{padding:18px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+    .faq .q{display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+    .faq .a{max-height:0;overflow:hidden;transition:max-height .25s ease}
+    footer{padding:36px 0;border-top:1px solid rgba(255,255,255,.08);color:#cbd5e1}
+    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--grid-gap)}
+    .credits{opacity:.8;font-size:14px;margin-top:12px}
+    /* Modal */
+    .modal{position:fixed;inset:0;background:rgba(2,6,23,.6);display:none;place-items:center;padding:20px;z-index:50}
+    .modal .panel{background:linear-gradient(180deg, rgb(0, 0, 0), rgba(255,255,255,.03));border:1px solid rgb(5, 173, 234);border-radius:18px;max-width:520px;width:100%;padding:24px}
+    .modal.show{display:grid}
+    .field{display:grid;gap:6px;margin-bottom:12px;}
+    .field select option{
+      color: black;
+    }
+    input,textarea,select{
+      width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgb(253, 254, 254);color:var(--text);outline:none;
+    }
+    .toast{position:fixed;right:16px;bottom:16px;background:#02233a;color: #e0f2fe;border:1px solid rgba(14,165,233,.35);padding:12px 14px;border-radius:14px;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);transition:.2s;z-index:60}
+    .toast.show{opacity:1;transform:translateY(0)}
+    /* Responsive */
+    @media (max-width: 1000px){
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr 1fr}
+      .stats{grid-template-columns:1fr 1fr}
+      .footer-grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width: 640px){
+      h1{font-size:34px}
+      .grid-3, .grid-2, .stats, .kpis{grid-template-columns:1fr}
+      .footer-grid{grid-template-columns:1fr}
+      .nav-links{display:none}
+    }
+    /* Light theme (toggled) */
+    body.light{
+      --bg:#f7fafc; --card:#ffffff; --text:#0b1220; --muted:#334155;
+      background:
+      radial-gradient(1200px 600px at 10% -10%, rgba(14,165,233,0.12), transparent 60%),
+      radial-gradient(900px 500px at 90% 10%, rgba(34,197,94,0.12), transparent 55%),
+      linear-gradient(180deg, #f7fafc 0%, #f7fafc 100%);
+    }
+    body.light .kpi, body.light .service, body.light .case, body.light .stat, body.light .faq, body.light .modal .panel{
+      background:#ffffffcc;border-color:#e2e8f0;
+    }
+    body.light .bar{background:#e2e8f0}
+    .sr{position:absolute;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Akindele Michael",
+    "jobTitle": "Google Ads & Meta Ads Specialist",
+    "url": "https://reladex.com.ng",
+    "sameAs": ["https://reladex.com.ng"],
+    "knowsAbout": ["Google Ads", "Meta Ads", "SEO", "WordPress", "HTML", "CSS", "JavaScript"],
+    "worksFor": {"@type":"Organization","name":"iLotbet"}
+  }
+  </script>
+</head>
+<body>
+  <!-- Nav -->
+  
+
+  <header class="nav">
+  <div class="nav-inner">
+    <!-- Logo -->
+    <div class="logo" aria-label="Ads specialist logo">
+      <!-- Ads-focused SVG logo -->
+      <svg width="46" height="46" fill="#ffffff" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-16.18 -16.18 109.42 109.42" xml:space="preserve" stroke="#ffffff" transform="matrix(1, 0, 0, 1, 0, 0)rotate(0)" stroke-width="0.0007705500000000002"><g id="SVGRepo_bgCarrier" stroke-width="0" transform="translate(0,0), scale(1)"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#030303" stroke-width="2.6198700000000006"> <g> <g> <g> <path d="M48.381,35.168c0-5.601-4.479-9.855-9.854-9.855c-5.601,0-9.856,4.479-9.856,9.855c0,4.256,2.688,7.84,6.496,9.184 l-12.32,32.703h15.681V35.168l-0.896,2.464c-0.896-0.447-1.792-1.345-1.792-2.464c0-1.345,1.12-2.688,2.688-2.688 c1.345,0,2.688,1.12,2.688,2.688c0,1.119-0.672,2.017-1.791,2.464l2.463,6.943C45.695,43.008,48.381,39.424,48.381,35.168z"></path> <path d="M61.151,35.168c0-12.319-10.08-22.625-22.624-22.625c-12.32,0-22.624,10.08-22.624,22.625 c0,9.631,6.048,17.92,14.56,21.055l2.464-6.942c-5.823-2.24-9.855-7.615-9.855-14.11c0-8.289,6.72-15.232,15.231-15.232 c8.288,0,15.231,6.72,15.231,15.232c0,6.495-4.031,12.096-9.854,14.11l2.465,6.942C54.879,53.088,61.151,44.799,61.151,35.168z"></path> <path d="M38.527,0C19.263,0,3.359,15.68,3.359,35.168c0,15.008,9.408,27.775,22.848,32.928l2.464-6.943 C18.145,57.12,10.751,47.04,10.751,35.17c0-15.232,12.544-27.776,27.776-27.776c15.23,0,27.773,12.544,27.773,27.776 c0,11.87-7.613,21.95-17.92,25.982l2.466,6.943c13.217-4.928,22.849-17.92,22.849-32.928C73.695,15.68,57.791,0,38.527,0z"></path> </g> </g> </g> </g><g id="SVGRepo_iconCarrier"> <g> <g> <g> <path d="M48.381,35.168c0-5.601-4.479-9.855-9.854-9.855c-5.601,0-9.856,4.479-9.856,9.855c0,4.256,2.688,7.84,6.496,9.184 l-12.32,32.703h15.681V35.168l-0.896,2.464c-0.896-0.447-1.792-1.345-1.792-2.464c0-1.345,1.12-2.688,2.688-2.688 c1.345,0,2.688,1.12,2.688,2.688c0,1.119-0.672,2.017-1.791,2.464l2.463,6.943C45.695,43.008,48.381,39.424,48.381,35.168z"></path> <path d="M61.151,35.168c0-12.319-10.08-22.625-22.624-22.625c-12.32,0-22.624,10.08-22.624,22.625 c0,9.631,6.048,17.92,14.56,21.055l2.464-6.942c-5.823-2.24-9.855-7.615-9.855-14.11c0-8.289,6.72-15.232,15.231-15.232 c8.288,0,15.231,6.72,15.231,15.232c0,6.495-4.031,12.096-9.854,14.11l2.465,6.942C54.879,53.088,61.151,44.799,61.151,35.168z"></path> <path d="M38.527,0C19.263,0,3.359,15.68,3.359,35.168c0,15.008,9.408,27.775,22.848,32.928l2.464-6.943 C18.145,57.12,10.751,47.04,10.751,35.17c0-15.232,12.544-27.776,27.776-27.776c15.23,0,27.773,12.544,27.773,27.776 c0,11.87-7.613,21.95-17.92,25.982l2.466,6.943c13.217-4.928,22.849-17.92,22.849-32.928C73.695,15.68,57.791,0,38.527,0z"></path> </g> </g> </g> </g></svg>
+      <div style="font-size:15px">AKINDELE MICHAEL • Ads Specialist</div>
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#case">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#tools">Tools</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Right side -->
+    <div style="display:flex;align-items:center;gap:10px">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌗</button>
+      <a class="btn btn-outline" href="#contact">Work With Me</a>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        ☰
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#case">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#tools">Tools</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+
+
+
+
+  <!-- Hero -->
+  <div class="container">
+    <section class="hero firstpage">
+      <div class="left card">
+        <span class="chip">Certified Google & Meta Ads</span>
+        <h1>Grow Faster with High-Performance Google & Meta Ads</h1>
+        <p class="sub">Hi, I’m <strong>Akindele Michael</strong> — I plan, launch, and optimize ad campaigns that build <strong>brand awareness</strong> and drive <strong>registrations</strong>. I also bring hands-on <strong>SEO</strong> and <strong>WordPress/HTML/CSS/JS</strong> dev skills to fix leaks and improve conversion.</p>
+        <div class="cta-row">
+          <a class="btn" href="#contact">Book a Free Consultation</a>
+          <button class="btn btn-light" id="openModal">Get a Quick Quote</button>
+        </div>
+        <div class="badges">
+          <span class="chip">Google Ads Certified</span>
+          <span class="chip">Meta Blueprint Certified</span>
+          <span class="chip">Reladex.com.ng Owner</span>
+        </div>
+        <div class="kpis">
+          <div class="kpi">
+            <div class="num" data-counter="120">0+</div>
+            <div class="label">Campaigns Launched</div>
+          </div>
+          <div class="kpi">
+            <div class="num" data-counter="0.03">$0</div>
+            <div class="label">Lowest CPC Achieved</div>
+          </div>
+          <div class="kpi">
+            <div class="num" data-counter="300">0%</div>
+            <div class="label">CTR Uplift (max)</div>
+          </div>
+        </div>
+      </div>
+      <div class="right card">
+        <div class="orb">
+          <!-- Decorative SVG lines-->
+           <img src="./images/Google recent ads .png" height="auto" alt="">
+           
+          <svg viewBox="0 0 800 600" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#38bdf8"/>
+                <stop offset="100%" stop-color="#22c55e"/>
+              </linearGradient>
+            </defs>
+            <g stroke="url(#g1)" stroke-width="2" fill="none" opacity="0.6">
+              <path d="M0,500 C150,400 250,520 400,420 C550,320 650,480 800,380" />
+              <path d="M0,420 C150,320 250,440 400,340 C550,240 650,400 800,300" />
+              <path d="M0,340 C150,240 250,360 400,260 C550,160 650,320 800,220" />
+            </g>
+            <g fill="url(#g1)" opacity="0.35">
+              <circle cx="140" cy="120" r="6"/>
+              <circle cx="620" cy="220" r="8"/>
+              <circle cx="360" cy="360" r="5"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="section-title">
+        <h2>Services</h2>
+        <div class="chip">Strategy • Setup • Scale</div>
+      </div>
+      <div class="grid grid-3">
+        <div class="service">
+          <span class="tag">Google Ads</span>
+          <h3>Search, Display, YouTube & Performance Max</h3>
+          <p>Full-funnel campaigns built for awareness, traffic and conversions. Keyword research, ad copy, creative testing, bidding, and continuous optimization.</p>
+          <div class="card-cta">
+            <button class="btn btn-outline" onclick="selectService('Google Ads')">Add to Brief</button>
+            <a class="btn" href="#contact">Start Now</a>
+          </div>
+        </div>
+        <div class="service">
+          <span class="tag">Meta Ads</span>
+          <h3>Facebook & Instagram</h3>
+          <p>High-impact creatives and audience targeting for reach, engagement, leads, and registrations. Pixel setup, events, and conversion API ready.</p>
+          <div class="card-cta">
+            <button class="btn btn-outline" onclick="selectService('Meta Ads')">Add to Brief</button>
+            <a class="btn" href="#contact">Start Now</a>
+          </div>
+        </div>
+        <div class="service">
+          <span class="tag">SEO + Web</span>
+          <h3>SEO & WordPress Development</h3>
+          <p>Fix on-page issues, improve load speed, landing pages, and funnels. WordPress/HTML/CSS/JS to unlock better Quality Score and conversion rates.</p>
+          <div class="card-cta">
+            <button class="btn btn-outline" onclick="selectService('SEO & Web')">Add to Brief</button>
+            <a class="btn" href="#contact">Start Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case / Experience -->
+    <section id="case">
+      <div class="section-title">
+      <div class="case experience" style="margin-bottom:12px">
+        <h2>Experience & Platforms</h2>
+        <ul>
+          <li><strong>iLotbet (Online betting platform)</strong> — Google Ads manager and other platforms "Boom play, Adsterra, Phoenix" (Febuary 2025 – present)</li>
+
+          <li><strong>Brico Plan‑It</strong> — Propeller Ads Specialist (Remote, 2021 – 2022)</li>
+          <li><strong>AdvertoMedia</strong> — Programmatic Ads Manager (Remote, 2019–2020)</li>
+        </ul>
+      </div>
+</div>
+      <div class="grid grid-2">
+        <div class="case underscore">
+          <h3>Campaign Snapshot</h3>
+          <ul>
+            <li>Objective: Brand awareness & new user registrations</li>
+            <li>Placements: Feeds, Stories, Reels, Native</li>
+            <li>Audiences: Sports fans, bettors, and lookalikes</li>
+            <li>Outcome: Lower CPCs and steady registration growth</li>
+          </ul>
+          <div class="stats" style="margin-top:12px">
+            <div class="stat">
+              <div class="big" data-counter="0.03">$0</div>
+              <div class="mini">Best CPC</div>
+            </div>
+            <div class="stat">
+              <div class="big" data-counter="153">0+</div>
+              <div class="mini">Ad Groups</div>
+            </div>
+            <div class="stat">
+              <div class="big" data-counter="4">0</div>
+              <div class="mini">Channels</div>
+            </div>
+            <div class="stat">
+              <div class="big" data-counter="3">0</div>
+              <div class="mini">A/B Tests</div>
+            </div>
+          </div>
+        </div>
+        <div class="case underscore" id="skills">
+          <h3>Skills</h3>
+          <div class="skills">
+            <div class="skill"><strong>Google Ads</strong> <div class="bar"><i data-progress="92"></i></div></div>
+            <div class="skill"><strong>Meta Ads</strong> <div class="bar"><i data-progress="90"></i></div></div>
+            <div class="skill"><strong>SEO</strong> <div class="bar"><i data-progress="85"></i></div></div>
+            <div class="skill"><strong>WordPress</strong> <div class="bar"><i data-progress="88"></i></div></div>
+            <div class="skill"><strong>HTML/CSS/JS</strong> <div class="bar"><i data-progress="82"></i></div></div>
+          </div>
+          <div class="card-cta">
+            <button class="btn btn-outline" onclick="copyEmail()">Copy My Email</button>
+            <button class="btn" id="openModal2">Request Proposal</button>
+          </div>
+          <p class="credits">Also the owner of <a href="https://reladex.com.ng" target="_blank" rel="noopener">Reladex.com.ng</a>.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Projects / Achievements -->
+    <section id="projects">
+      <div class="section-title">
+        <h2>Projects & Achievements</h2>
+        <div class="chip">Case Studies • Proof of Work</div>
+      </div>
+      <div class="grid grid-3">
+        <div class="case"><h4>Google Ads (past 6 Months)</h4><img src="./images/google ads 6 months.png" alt="Project 1" style="width:100%;border-radius:12px"/></div>
+        <div class="case"><h4>Google Ads</h4><img src="./images/port NGN Naira.jpg" alt="Project 2" style="width:100%;border-radius:12px"/></div>
+        <div class="case"><h4>Phoenix Ads</h4><img src="./images/Phoenix ads.jpg" alt="Project 3" style="width:100%;border-radius:12px"/></div>
+        <div class="case"><h4>Adsterra Ads</h4><img src="./images/Adsterra correct.png" alt="Project 4" style="width:100%;border-radius:12px"/></div>
+        <div class="case"><h4>Boomplay Ads</h4><img src="./images/boomplay screenshot.png" alt="Project 6" style="width:100%;border-radius:12px"/></div>
+      </div>
+    </section>
+
+
+
+    <!-- FAQs -->
+    <section id="faq">
+      <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+        <div class="chip">Transparent • Simple</div>
+      </div>
+      <div class="grid">
+        <div class="faq">
+          <div class="q" onclick="toggleFaq(this)">
+            <h3 style="margin:0">How soon can we start?</h3><span aria-hidden="true">＋</span>
+          </div>
+          <div class="a"><p>Immediately after a discovery call and access to your ad accounts, we can start with a quick audit and first campaign within a few days.</p></div>
+        </div>
+        <div class="faq">
+          <div class="q" onclick="toggleFaq(this)">
+            <h3 style="margin:0">What do you need from me?</h3><span aria-hidden="true">＋</span>
+          </div>
+          <div class="a"><p>Business goals, budget range, target audience, landing page, brand assets (logo, images), and access to ad accounts/pixels/conversion tracking.</p></div>
+        </div>
+        <div class="faq">
+          <div class="q" onclick="toggleFaq(this)">
+            <h3 style="margin:0">Do you manage creatives?</h3><span aria-hidden="true">＋</span>
+          </div>
+          <div class="a"><p>Yes. I craft ad copy, suggest creative directions, and coordinate designers if needed. I also run structured A/B tests.</p></div>
+        </div>
+      </div>
+    </section>
+    <!-- Software Tools (added per request) -->
+    <section id="tools">
+      <div class="section-title">
+        <h2>Software Tools</h2>
+        <div class="chip">Tools I Use</div>
+      </div>
+      <div class="grid grid-3">
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Google Analytics</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Google Tag Manager</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>ChatGPT</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Semrush</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Ahrefs</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Hsuper.tools</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Google Search Console</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Ubersuggest</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Keyword Planner</h3></div>
+        <div class="service"><div style="font-weight:700;margin-bottom:8px"></div><h3>Google Trend</h3></div>
+        </div>
+        </div>
+       </div>
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="worktogether">
+      <div class="section-title">
+        <h2>Let’s Work Together</h2>
+        <div class="chip">Book a Free Consultation</div>
+      </div>
+      <div class="grid grid-2">
+        <div class="case">
+          <form id="contactForm" onsubmit="return submitForm(event)">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@email.com" required />
+            </div>
+            <div class="field">
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option>Google Ads</option>
+                <option>Meta Ads</option>
+                <option>SEO & Web</option>
+                <option>Full Growth Setup</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Project Brief</label>
+              <textarea id="message" name="message" rows="5" placeholder="Share your goals, timeline, and budget range..."></textarea>
+            </div>
+            <button class="btn" type="submit">Send Request</button>
+            <a class="btn btn-outline whatsappup" target="_blank" rel="noopener" href="https://wa.link/ertzji">Chat on WhatsApp</a>
+          </form>
+          <p class="credits">Prefer email? <a href="mailto:gmail.com"><strong>michaelakixe@gmail.com</strong></a></p>
+        </div>
+        <div class="case">
+          <h3>Why Brands Choose Me</h3>
+          <ul>
+            <li>Certified in Google & Meta Ads</li>
+            <li>Hands-on experience with iLotbet and personal website</li>
+            <li>Blend of marketing + dev skills</li>
+            <li>Transparent reporting & growth mindset</li>
+          </ul>
+          <div class="card-cta">
+            <a class="btn" href="#faq">Read FAQs</a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="margin-bottom:8px">
+            <div>Akindele Michael</div>
+          </div>
+          <div>Google Ads & Meta Ads Specialist • SEO • WordPress Developer</div>
+          <div class="credits">© <span id="year"></span> Akindele Michael. All rights reserved.</div>
+        </div>
+        <div>
+          <strong>Quick Links</strong>
+          <ul style="list-style:none;padding-left:0;line-height:1.9">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#case">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Connect</strong>
+          <ul style="list-style:none;padding-left:0;line-height:1.9">
+            <li><a href="mailto:hello@reladex.com.ng">Email</a></li>
+            <li><a target="_blank" rel="noopener" href="https://reladex.com.ng">Reladex.com.ng</a></li>
+            <li><a target="_blank" rel="noopener" href="https://wa.link/ertzji">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <h3 style="margin:0">Quick Quote</h3>
+        <button onclick="closeModal()" class="btn btn-outline">Close</button>
+      </div>
+      <form onsubmit="return submitModal(event)">
+        <div class="field">
+          <label>Company</label>
+          <input id="mCompany" placeholder="Your company or project name" required/>
+        </div>
+        <div class="field">
+          <label>Goal</label>
+          <select id="mGoal">
+            <option>Brand Awareness</option>
+            <option>Registrations/Leads</option>
+            <option>Sales</option>
+            <option>Full-Funnel</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Monthly Ad Budget ($)</label>
+          <input id="mBudget" type="number" min="0" placeholder="e.g. 250000" />
+        </div>
+        <div class="field">
+          <label>Selected Services</label>
+          <input id="mServices" placeholder="Auto-filled from page selections" />
+        </div>
+        <button class="btn" type="submit">Get Estimate</button>
+      </form>
+      <p id="quoteResult" style="margin-top:10px;color:#a7f3d0"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied email to clipboard</div>
+
+  
+</body>
+</html>
+
+<script>
+// ===== UTILITIES =====
+const $ = (sel, ctx=document) => ctx.querySelector(sel);
+const $$ = (sel, ctx=document) => Array.from(ctx.querySelectorAll(sel));
+
+// Year
+if($("#year")) $("#year").textContent = new Date().getFullYear();
+
+// Smooth scroll for same-page anchors
+$$('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    if(id.length > 1){
+      e.preventDefault();
+      const el = document.querySelector(id);
+      if(el) el.scrollIntoView({behavior:'smooth'});
+    }
+  });
+});
+
+// Theme toggle with localStorage
+const bodyEl = document.body;
+const themeToggle = $("#themeToggle");
+const setTheme = (t) => {
+  if(t === "light"){ bodyEl.classList.add("light"); }
+  else { bodyEl.classList.remove("light"); }
+  localStorage.setItem("theme", t);
+};
+setTheme(localStorage.getItem("theme") || "dark");
+if(themeToggle) themeToggle.addEventListener("click", () => {
+  const next = bodyEl.classList.contains("light") ? "dark" : "light";
+  setTheme(next);
+});
+
+// KPI counters
+function animateCounters(){
+  $$("[data-counter]").forEach(el => {
+    const target = parseFloat(el.getAttribute("data-counter")) || 0;
+    const isMoney = el.textContent.includes("$");
+    const isPercent = el.textContent.includes("%");
+    const start = 0;
+    const duration = 1000;
+    const startTime = performance.now();
+    (function step(now){
+      const p = Math.min((now - startTime) / duration, 1);
+      const val = start + (target - start) * p;
+      if(isPercent) el.textContent = Math.round(val) + "%";
+      else if(isMoney) {
+        const formatted = Math.round(val * 100) / 100;
+        el.textContent = "$" + (formatted % 1 === 0 ? formatted.toFixed(0) : formatted.toFixed(2));
+      } else {
+        el.textContent = Math.round(val) + (el.textContent.endsWith("+") ? "+" : "");
+      }
+      if(p < 1) requestAnimationFrame(step);
+    })(performance.now());
+  });
+}
+
+// Intersection Observer for reveals + counters
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+      if(entry.target.classList.contains("hero")) animateCounters();
+      if(entry.target.id === "skills") fillBars();
+    }
+  });
+}, {threshold: .25});
+[".hero","#services","#case","#faq","#contact"].forEach(sel => {
+  const el = document.querySelector(sel);
+  if(el) io.observe(el);
+});
+
+// Skill bars fill
+function fillBars(){
+  $$("[data-progress]").forEach(i=>{
+    const p = i.getAttribute("data-progress") || 0;
+    i.style.width = "0%";
+    setTimeout(()=> i.style.width = p + "%", 50);
+  });
+}
+
+// FAQ accordion
+function toggleFaq(el){
+  const a = el.nextElementSibling;
+  if(!a) return;
+  const open = a.style.maxHeight && a.style.maxHeight !== "0px";
+  a.style.maxHeight = open ? "0px" : a.scrollHeight + "px";
+  const symbol = el.querySelector("span");
+  if(symbol) symbol.textContent = open ? "＋" : "－";
+}
+
+// Modal
+const modal = $("#modal");
+const openModalBtns = [$("#openModal"), $("#openModal2")].filter(Boolean);
+openModalBtns.forEach(btn => btn.addEventListener("click", ()=>{
+  const ms = $("#mServices");
+  if(ms) ms.value = selectedServices.join(", ");
+  if(modal) modal.classList.add("show");
+}));
+function closeModal(){ if(modal) modal.classList.remove("show"); }
+if(modal) modal.addEventListener("click", (e)=>{ if(e.target === modal) closeModal(); });
+
+// Services selection -> add to brief
+const selectedServices = [];
+function selectService(name){
+  if(!selectedServices.includes(name)) selectedServices.push(name);
+  showToast(`Added "${name}" to brief`);
+}
+
+// Copy email
+function copyEmail(){
+  const email = "michaelakixe@gmail.com";
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(email).then(()=> showToast("Copied email to clipboard"));
+  } else {
+    const ta = document.createElement("textarea"); ta.value = email; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); showToast("Copied email to clipboard"); } catch(e){ showToast("Copy failed"); }
+    ta.remove();
+  }
+}
+
+// Toast
+let toastTimer;
+function showToast(msg){
+  const t = $("#toast");
+  if(!t) return;
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=> t.classList.remove("show"), 2000);
+}
+
+// Forms (client-side demo)
+function submitForm(e){
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(e.target).entries());
+  if(!data.name || !data.email){ showToast("Please fill required fields"); return false; }
+  showToast("Thanks! I’ll reply shortly.");
+  e.target.reset();
+  return false;
+}
+function submitModal(e){
+  e.preventDefault();
+  const budget = parseFloat($("#mBudget").value || "0");
+  const goal = $("#mGoal").value;
+  const services = $("#mServices").value || "Google Ads";
+  const mgmt = Math.max(75, Math.round(budget * 0.15));
+  const qr = $("#quoteResult");
+  if(qr) qr.textContent = `Estimated monthly management: $${mgmt.toLocaleString()} • Goal: ${goal} • Services: ${services}`;
+  showToast("Estimate generated");
+  return false;
+}
+
+// Minor parallax on hero orb
+const orb = document.querySelector(".orb");
+if(orb){
+  orb.addEventListener("mousemove", (e)=>{
+    const r = orb.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    orb.style.transform = `translate(${x*6}px, ${y*6}px)`;
+  });
+  orb.addEventListener("mouseleave", ()=>{ orb.style.transform = "translate(0,0)"; });
+}
+
+// Hamburger toggle
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  mobileMenu.classList.toggle('show');
+});
+
+
+</script>
+</body>
